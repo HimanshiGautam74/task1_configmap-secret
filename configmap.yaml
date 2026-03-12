@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: configmap1
+data:
+  app_name: newapp
+  app_version: latest
+  app_color: "blue"
+  db_connection: localhost
+  db_host: "mysql"
+  db_port: "3306"
